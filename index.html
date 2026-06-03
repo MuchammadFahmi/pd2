@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finovate - Your Trusted Consulting Partner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-icon">*</div>
+            <span>Finovate</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#home" class="active">Home <span class="chevron"></span></a>
+            <a href="#services">Services <span class="chevron"></span></a>
+            <a href="#industries">Industries <span class="chevron"></span></a>
+            <a href="#about">About <span class="chevron"></span></a>
+            <a href="#insight" class="nav-pill">Insight</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="search-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </button>
+            <a href="#contact" class="btn btn-primary">Contact Us</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#industries" class="mobile-link">Industries</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#insight" class="mobile-link">Insight</a>
+        <a href="#contact" class="btn btn-primary">Contact Us</a>
+    </nav>
+
+    <main>
+        <section id="home" class="hero" style="background-image: url('Asset/bg.png');">
+            <div class="hero-content">
+                <h1>Your Trusted<br>Consulting Partner</h1>
+                <a href="#" class="btn btn-primary btn-icon">
+                    Free Consultation
+                    <span class="icon-arrow">↗</span>
+                </a>
+            </div>
+            <div class="hero-bottom-bar">
+                <div class="info-pill">TRUSTED PARTNER</div>
+                <div class="info-pill">FINANCIAL SERVICES</div>
+                <div class="info-pill">INVESTING</div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="card card-white">
+                <div class="card-header">
+                    <span class="badge">WHO WE ARE</span>
+                    <a href="#" class="icon-link">↗</a>
+                </div>
+                <h3>Leading Provider of Analytics and Financial Services</h3>
+                <div class="card-img-placeholder placeholder-1"></div>
+            </div>
+
+            <div class="card card-green">
+                <div class="card-img-cutout placeholder-2"></div>
+                <div class="card-content-bottom">
+                    <span class="badge badge-dark">RECOGNITION</span>
+                    <div class="card-footer-flex">
+                        <h3>Finovate Consulting Named a Agentforce Partner</h3>
+                        <a href="#" class="icon-link icon-link-white">↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-white">
+                <div class="card-header">
+                    <span class="badge">REPORT</span>
+                    <a href="#" class="icon-link">↗</a>
+                </div>
+                <h3>2024 Diversity, Equity, and Inclusion Report</h3>
+                <div class="card-img-placeholder placeholder-3"></div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="services-header">
+                <span class="badge">SERVICES</span>
+                <h2>We Champion the Bold to<br>Achieve the Extraordinary</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card placeholder-4">
+                    <div class="service-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg></div>
+                </div>
+                <div class="service-card placeholder-5">
+                    <div class="service-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg></div>
+                </div>
+                <div class="service-card placeholder-6">
+                    <div class="service-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg></div>
+                </div>
+                <div class="service-card placeholder-7">
+                    <div class="service-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="9" y1="21" x2="9" y2="9"></line>
+                        </svg></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="industries" class="services" style="background-color: var(--bg-light); border-radius: 0;">
+            <div class="services-header">
+                <span class="badge">INDUSTRIES</span>
+                <h2>Expertise Across Key Sectors</h2>
+            </div>
+            <div class="features" style="padding-top: 0; margin-top: 0;">
+                <div class="card card-white" style="min-height: 350px;">
+                    <h3 style="margin-bottom: 1rem;">Finance & Banking</h3>
+                    <p style="color: var(--text-light); flex-grow: 1;">Navigating regulatory complexities and driving
+                        digital transformation in the financial sector.</p>
+                    <div class="card-img-placeholder"
+                        style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center; height: 150px;">
+                    </div>
+                </div>
+                <div class="card card-white" style="min-height: 350px;">
+                    <h3 style="margin-bottom: 1rem;">Healthcare</h3>
+                    <p style="color: var(--text-light); flex-grow: 1;">Optimizing patient care models and streamlining
+                        operations for healthcare providers.</p>
+                    <div class="card-img-placeholder"
+                        style="background-image: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center; height: 150px;">
+                    </div>
+                </div>
+                <div class="card card-white" style="min-height: 350px;">
+                    <h3 style="margin-bottom: 1rem;">Technology</h3>
+                    <p style="color: var(--text-light); flex-grow: 1;">Accelerating innovation and scaling product
+                        development for tech enterprises.</p>
+                    <div class="card-img-placeholder"
+                        style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center; height: 150px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="services">
+            <div class="services-header">
+                <span class="badge">ABOUT US</span>
+                <h2>Who We Are</h2>
+            </div>
+            <div class="features"
+                style="padding-top: 0; margin-top: 0; grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem;">
+                <div style="border-radius: 24px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Team" style="width: 100%; display: block;">
+                </div>
+                <div>
+                    <h3 style="font-size: 2.5rem; margin-bottom: 1.5rem; font-weight: 500; line-height: 1.2;">Empowering
+                        Businesses to Reach New Heights</h3>
+                    <p style="color: var(--text-light); margin-bottom: 1.5rem; font-size: 1.1rem;">Finovate is a premier
+                        consulting firm dedicated to helping organizations navigate complex challenges and seize new
+                        opportunities. With decades of combined experience, our team brings unparalleled expertise to
+                        every engagement.</p>
+                    <p style="color: var(--text-light); margin-bottom: 2.5rem; font-size: 1.1rem;">We believe in driving
+                        sustainable growth through innovative strategies and collaborative partnerships.</p>
+                    <a href="#contact" class="btn btn-primary">Work With Us</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="insight" class="services" style="background-color: var(--bg-light); border-radius: 0;">
+            <div class="services-header">
+                <span class="badge">INSIGHT</span>
+                <h2>Latest News & Articles</h2>
+            </div>
+            <div class="services-grid" style="padding: 0 4rem;">
+                <div class="service-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); padding: 0;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1.5rem; background: linear-gradient(transparent, rgba(0,0,0,0.8));">
+                        <span class="badge badge-dark"
+                            style="background: white; border: none; margin-bottom: 0.5rem; display: inline-block;">REPORT</span>
+                        <h3 style="color: white; font-size: 1.1rem; margin:0;">2025 Market Trends</h3>
+                    </div>
+                </div>
+                <div class="service-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); padding: 0;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1.5rem; background: linear-gradient(transparent, rgba(0,0,0,0.8));">
+                        <span class="badge badge-dark"
+                            style="background: white; border: none; margin-bottom: 0.5rem; display: inline-block;">ANALYSIS</span>
+                        <h3 style="color: white; font-size: 1.1rem; margin:0;">The Future of Fintech</h3>
+                    </div>
+                </div>
+                <div class="service-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); padding: 0;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1.5rem; background: linear-gradient(transparent, rgba(0,0,0,0.8));">
+                        <span class="badge badge-dark"
+                            style="background: white; border: none; margin-bottom: 0.5rem; display: inline-block;">GUIDE</span>
+                        <h3 style="color: white; font-size: 1.1rem; margin:0;">Sustainable Investing</h3>
+                    </div>
+                </div>
+                <div class="service-card"
+                    style="background-image: url('https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); padding: 0;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1.5rem; background: linear-gradient(transparent, rgba(0,0,0,0.8));">
+                        <span class="badge badge-dark"
+                            style="background: white; border: none; margin-bottom: 0.5rem; display: inline-block;">NEWS</span>
+                        <h3 style="color: white; font-size: 1.1rem; margin:0;">Finovate Wins Award</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section"
+            style="margin: 4rem auto; max-width: 800px; box-shadow: 0 10px 40px rgba(0,0,0,0.05); border-radius: 24px;">
+            <div class="services-header" style="margin-bottom: 2rem;">
+                <h2>Get in Touch</h2>
+            </div>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" class="form-control" placeholder="How can we help you?" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" class="form-control" placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon" style="color: var(--primary-color);">*</div>
+                    <span style="color: var(--white);">Finovate</span>
+                </div>
+                <p>Empowering businesses to reach new heights with innovative strategies and unparalleled expertise.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon">LinkedIn</a>
+                    <a href="#" class="social-icon">Twitter</a>
+                    <a href="#" class="social-icon">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#industries">Industries</a>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <a href="#insight">Insight & News</a>
+                <a href="#">Diversity Report</a>
+                <a href="#">Career</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Finovate Consulting. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const mobileNav = document.getElementById('mobileNav');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            mobileNav.classList.toggle('open');
+            document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
+        });
+
+        // Close menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                mobileNav.classList.remove('open');
+                document.body.style.overflow = '';
+            });
+        });
+    </script>
+</body>
+
+</html>
